@@ -1,0 +1,5 @@
+# SSL
+```nginx
+listen 443 ssl;
+ssl_certificate /etc/nginx/cert.pem;
+ssl_certificate_key /etc/nginx/key.pem;
